@@ -1,5 +1,5 @@
 # 💫 About Me:
- 🔭 I'm currently working on an [R Shiny app](https://sentfromthehub.shinyapps.io/pssi-compass-tool/)<br>
+ 🔭 I'm currently working on an [R Shiny app](https://compasstool.ca/)<br>
 🌱 I'm currently learning about AWS<br> 💬 Ask me about R and I’ll preach the `magrittr` pipe operator as our lord and saviour  <br>🏎️ Forlorn F1 fan (Next Year is Our Year™)<br><br>
 
 
